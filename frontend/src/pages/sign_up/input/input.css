@@ -1,16 +1,23 @@
-.input-wrapper{
-    height: 50px;
-    width: 100%;
-    display: flex;
-    justify-content: space-around;
-   border-bottom: 2px solid white;
+.input-wrapper {
+  height: 50px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border-bottom: 2px solid white;
 }
-input{
-    height: 30%;
-    width: 80%;
-   border: none;
-   background: none;
-   color: white;
+
+input {
+  height: 100%;
+  width: 80%;
+  border: none;
+  background: none;
+  color: white;
+  outline: none;
+}
+
+input::placeholder {
+  color: white;
 }
 img{
     height: 70%;

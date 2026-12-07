@@ -1,8 +1,45 @@
-.container{
-  
+body {
+  margin: 0;
+  background: #ecece6;
+}
+
+.container {
   height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
+  position: relative;
+  overflow: hidden;
+  background: #ecece6;
+}
 
+.turtle {
+  position: absolute;
+  left: 12%;
+  top: 28%;
+  height: 260px;
+  mix-blend-mode: multiply;
+}
+
+.selfie {
+  position: absolute;
+  right: 4%;
+  top: 14%;
+  height: 420px;
+}
+
+@media (max-width: 1000px) {
+  .turtle,
+  .selfie,
+  .group {
+    display: none;
+  }
+}
+.group {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-60%);
+  height: 220px;
+  z-index: 0;
 }

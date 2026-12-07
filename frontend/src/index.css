@@ -1,0 +1,28 @@
+.input-wrapper {
+  height: 45px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border-bottom: 2px solid white;
+}
+
+.input-wrapper img {
+  height: 24px;
+  width: 24px;
+  object-fit: contain;
+}
+
+input {
+  flex: 1;
+  height: 100%;
+  border: none;
+  background: none;
+  color: white;
+  outline: none;
+  font-family: Montserrat, sans-serif;
+}
+
+input::placeholder {
+  color: white;
+}
